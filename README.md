@@ -58,8 +58,8 @@ Earlier: **Lumi-Dent — Webmaster / Content Manager** · May 2018 – July 2021
 | Area | Tools |
 | --- | --- |
 | Frontend | React, Next.js, TypeScript, JavaScript, HTML/CSS, React Query, Zod |
-| Backend | Node.js, Go/Fiber, Hono, Express, NestJS (learning), REST APIs, GraphQL |
-| Data | MongoDB, PostgreSQL, SQL, BigQuery, SQLite/D1 |
+| Backend | Node.js, NestJS, Go/Fiber, Hono, Express, REST APIs, GraphQL, tRPC |
+| Data | MongoDB, PostgreSQL (TypeORM, Drizzle), SQL, BigQuery, SQLite/D1 |
 | AI | MCP, OpenAI API, Claude Code, Codex |
 | State & UI | Redux, Redux Toolkit, reselect, Motion |
 | CMS & experimentation | Strapi, GrowthBook, A/B testing |
@@ -72,7 +72,7 @@ Earlier: **Lumi-Dent — Webmaster / Content Manager** · May 2018 – July 2021
 
 **Master's degree in Mechanical Engineering** — NTUU “Igor Sikorsky Kyiv Polytechnic Institute”, 2010–2016.
 
-Recent learning: **Agentic Engineering Workflows** workshop (SULICOM AI Academy, October 2026), **Front-end Architecture** lecture series (Genesis Tech, April 2026), and **Anthropic foundational courses** (December 2025).
+Recent learning: **Build an Instagram Clone with NestJS & Next.js** (Udemy, December 2026), **NestJS – Building Real Project API From Scratch** (Udemy, November 2026), **Agentic Engineering Workflows** workshop (SULICOM AI Academy, October 2026), **Front-end Architecture** lecture series (Genesis Tech, April 2026), and **Anthropic foundational courses** (December 2025).
 
 **Languages:** Ukrainian — native · English — B1 / Intermediate.
 
