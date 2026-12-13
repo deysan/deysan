@@ -2,7 +2,7 @@
 
 **Full Stack / Product Engineer · AI-first · Ukraine · Remote**
 
-I’m a Full Stack / Product Engineer with 4+ years building product web apps in **TypeScript**: **React and Next.js** on the frontend, **Node.js (NestJS) and Go** on the server. At Promova I owned Meta analytics across the browser, our Go backend and BigQuery (Event Match Quality 7.7 → 8.3/10) and shipped funnels, checkout and experimentation tooling. Recently I built two full-stack apps end to end on NestJS and PostgreSQL. I work AI-first: I build MCP servers and LLM tools and develop with Claude Code and Codex.
+I’m a Full Stack / Product Engineer with 4+ years building product web apps in **TypeScript**: **React and Next.js** on the frontend, **Node.js (NestJS) and Go** on the server. At Promova I owned Meta analytics across the browser, our Go backend and BigQuery (Event Match Quality 7.7 → 8.3/10) and shipped funnels, checkout and experimentation tooling. Recently I built two full-stack apps end to end on NestJS and PostgreSQL. I work AI-first: I build MCP servers and LLM tools and develop with Claude Code and Codex while keeping specs, tests and code review in my own hands.
 
 I work closely with product, design, backend, and ML teams to connect technical decisions with user needs and business goals.
 
