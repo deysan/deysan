@@ -2,7 +2,7 @@
 
 **Full Stack / Product Engineer · AI-first · Ukraine · Remote**
 
-I’m a Full Stack / Product Engineer with 4+ years building product web apps in **TypeScript**: **React and Next.js** on the frontend, **Node.js (NestJS) and Go** on the server. At Promova I owned Meta analytics across the browser, our Go backend and BigQuery (Event Match Quality 7.7 → 8.3/10) and shipped funnels, checkout and experimentation tooling. Recently I built two full-stack apps end to end on NestJS and PostgreSQL. I work AI-first: I build MCP servers and LLM tools and develop with Claude Code and Codex while keeping specs, tests and code review in my own hands.
+I’m a Full Stack / Product Engineer with 4+ years building product web apps in **TypeScript**: **React and Next.js** on the frontend, **Node.js (NestJS) and Go** on the server. At Promova I worked on growth and monetization: I owned Meta analytics so marketing could attribute purchases to ads (Event Match Quality 7.7 → 8.3/10), shipped A/B-tested funnel features (up to +40% ARPU) and built tooling that tripled experiment cadence. Recently I built two full-stack apps end to end on NestJS and PostgreSQL; one, Conduit, is accepted into the official open-source RealWorld catalog. I work AI-first: I build MCP servers and LLM tools and develop with Claude Code and Codex while keeping specs, tests and code review in my own hands.
 
 I work closely with product, design, backend, and ML teams to connect technical decisions with user needs and business goals.
 
@@ -19,8 +19,8 @@ I work closely with product, design, backend, and ML teams to connect technical 
 
 | Project | What it does | Stack / focus |
 | --- | --- | --- |
-| [Conduit API](https://github.com/deysan/nestjs-realworld-api) · [Swagger](https://nestjs-realworld-api-s48s.onrender.com/api/docs) | REST API for a Medium-like app; passes 100% of the official RealWorld API tests in CI. | NestJS, TypeScript, PostgreSQL/TypeORM, JWT, OpenAPI, Docker, GitHub Actions, Render + Neon |
-| [Conduit web](https://github.com/deysan/tanstack-start-realworld) · [Live demo](https://conduit-tanstack-start.netlify.app) | Server-rendered client for the API with cookie-based auth; passes the official RealWorld Playwright e2e suite (92 tests). | React 19, TanStack Start/Router/Query, Zod, Playwright, Netlify |
+| [Conduit API](https://github.com/deysan/nestjs-realworld-api) · [Swagger](https://nestjs-realworld-api-s48s.onrender.com/api/docs) | REST API for a Medium-like app; passes 100% of the official RealWorld API tests in CI. Listed in the official RealWorld catalog. | NestJS, TypeScript, PostgreSQL/TypeORM, JWT, OpenAPI, Docker, GitHub Actions, Render + Neon |
+| [Conduit web](https://github.com/deysan/tanstack-start-realworld) · [Live demo](https://conduit-tanstack-start.netlify.app) | Server-rendered client for the API with cookie-based auth; passes the official RealWorld Playwright e2e suite (92 tests). Listed in the official RealWorld catalog. | React 19, TanStack Start/Router/Query, Zod, Playwright, Netlify |
 | [Unicorn](https://github.com/deysan/unicorn-funnel-analytics) | Quiz & Funnel Analytics: a quiz funnel with an analytics report. | React, Hono API on Cloudflare Workers, D1/SQLite, Zod, Vitest, Playwright, CI |
 | [MirrorCube](https://github.com/deysan/mirror-cube) · [Live demo](https://mirror-cube.netlify.app/) | Interactive 2×2 Mirror Cube solver with animated instructions in English and Ukrainian. | React, TypeScript, Three.js, React Three Fiber, Web Workers |
 | [Product Catalog Editor](https://github.com/deysan/product-catalog-editor) | Learning project for spec-driven development with Codex; currently implements catalog loading, validation, and UI states. | React, TypeScript, Zustand, Vitest |
