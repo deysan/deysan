@@ -23,7 +23,7 @@ I work closely with product, design, backend, and ML teams to connect technical 
 | [Conduit web](https://github.com/deysan/tanstack-start-realworld) · [Live demo](https://conduit-tanstack-start.netlify.app) | Server-rendered client for the API with cookie-based auth; passes the official RealWorld Playwright e2e suite (92 tests). Listed in the official RealWorld catalog. | React 19, TanStack Start/Router/Query, Zod, Playwright, Netlify |
 | [Unicorn](https://github.com/deysan/unicorn-funnel-analytics) | Quiz & Funnel Analytics: a quiz funnel with an analytics report. | React, Hono API on Cloudflare Workers, D1/SQLite, Zod, Vitest, Playwright, CI |
 | [MirrorCube](https://github.com/deysan/mirror-cube) · [Live demo](https://mirror-cube.netlify.app/) | Interactive 2×2 Mirror Cube solver with animated instructions in English and Ukrainian. | React, TypeScript, Three.js, React Three Fiber, Web Workers |
-| [Product Catalog Editor](https://github.com/deysan/product-catalog-editor) | Learning project for spec-driven development with Codex; currently implements catalog loading, validation, and UI states. | React, TypeScript, Zustand, Vitest |
+| [Product Catalog Editor](https://github.com/deysan/product-catalog-editor) | Spec-driven development with Codex: currently implements catalog loading, validation, and UI states. | React, TypeScript, Zustand, Vitest |
 
 ## Experience
 
