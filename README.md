@@ -75,7 +75,7 @@ Earlier: **Lumi-Dent — Webmaster / Content Manager** · May 2018 – July 2021
 
 Recent learning: **Build an Instagram Clone with NestJS & Next.js** (Udemy, December 2026), **NestJS – Building Real Project API From Scratch** (Udemy, November 2026), **Agentic Engineering Workflows** workshop (SULICOM AI Academy, October 2026), **Front-end Architecture** lecture series (Genesis Tech, April 2026), and **Anthropic foundational courses** (December 2025).
 
-**Languages:** Ukrainian — native · English — B1 / Intermediate.
+**Languages:** Ukrainian — native · English — B2 / Upper-Intermediate.
 
 
 
