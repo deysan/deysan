@@ -28,7 +28,7 @@ I work closely with product, design, backend, and ML teams to connect technical 
 ## Experience
 
 **Promova — Full-Stack Engineer**  
-February 2025 – September 2026
+February 2025 – August 2026
 
 During my time at Promova, I contributed through my work account: [@adeisan](https://github.com/adeisan).
 
